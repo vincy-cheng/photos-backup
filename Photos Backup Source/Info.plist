@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key><string>PhotosBackup</string>
+    <key>CFBundleIdentifier</key><string>org.photosbackup.photos-backup</string>
+    <key>CFBundleIconFile</key><string>PhotosBackup.icns</string>
+    <key>CFBundleName</key><string>Photos Backup</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>NSPhotoLibraryUsageDescription</key><string>Photos Backup reads original photos and videos to export them to your chosen backup folder.</string>
+    <key>CFBundleURLTypes</key>
+    <array><dict><key>CFBundleURLSchemes</key><array><string>photos-backup</string></array></dict></array>
+</dict>
+</plist>
